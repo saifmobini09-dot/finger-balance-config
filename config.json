@@ -1,13 +1,62 @@
 {
   "minVersion": 1,
   "updateUrl": "",
-  "killSwitch": { "ads": false, "store": false, "events": false, "codes": false },
-  "rewards": { "coinMult": 1, "xpMult": 1, "adReward": 100 },
+  "killSwitch": {
+    "ads": false,
+    "store": false,
+    "events": false,
+    "codes": false
+  },
+  "rewards": {
+    "coinMult": 1,
+    "xpMult": 1,
+    "adReward": 100
+  },
   "diffDefault": 0,
-  "event": null,
-  "announcement": "سلام",
-  "sponsors": [],
-  "codes": {},
+  "event": {
+    "id": "evmxvwrt51",
+    "title": "Weekend Boost",
+    "text": "Double coins!",
+    "coinMult": 2,
+    "start": "2026-01-01",
+    "end": "2030-12-31"
+  },
+  "announcement": "New levels coming soon!",
+  "sponsors": [
+    {
+      "id": "sp1",
+      "placement": "menu",
+      "label": "SPONSORED",
+      "title": "Your Brand Here",
+      "text": "Reach thousands of players.",
+      "url": "https://example.com",
+      "cta": "Visit",
+      "start": "2026-01-01",
+      "end": "2030-12-31"
+    },
+    {
+      "id": "sp2",
+      "placement": "store",
+      "label": "SPONSORED",
+      "title": "Store Partner",
+      "text": "Special offer for Finger Balance players.",
+      "url": "https://example.com/offer",
+      "cta": "Open"
+    },
+    {
+      "id": "sp3",
+      "placement": "result",
+      "label": "SPONSORED",
+      "title": "Challenge Sponsor",
+      "text": "Sponsored daily challenge.",
+      "url": "https://example.com/c"
+    }
+  ],
+  "codes": {
+    "sha256:bc3b7fdb033ce59b2642b394e466dfe8784d1f9d98c3ea6cf1b0ee9c4ed13b4e": {}
+  },
   "analyticsUrl": "",
-  "admob": { "rewardedId": "" }
+  "admob": {
+    "rewardedId": ""
+  }
 }
