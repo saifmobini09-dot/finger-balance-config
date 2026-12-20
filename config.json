@@ -1,24 +1,13 @@
 {
   "minVersion": 1,
   "updateUrl": "",
-  "killSwitch": {
-    "ads": false,
-    "store": false,
-    "events": false,
-    "codes": false
-  },
-  "rewards": {
-    "coinMult": 1,
-    "xpMult": 1,
-    "adReward": 100
-  },
+  "killSwitch": { "ads": false, "store": false, "events": false, "codes": false },
+  "rewards": { "coinMult": 1, "xpMult": 1, "adReward": 100 },
   "diffDefault": 0,
   "event": null,
-  "announcement": "",
+  "announcement": "سلام",
   "sponsors": [],
   "codes": {},
   "analyticsUrl": "",
-  "admob": {
-    "rewardedId": ""
-  }
+  "admob": { "rewardedId": "" }
 }
