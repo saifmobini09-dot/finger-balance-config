@@ -8,52 +8,20 @@
     "codes": false
   },
   "rewards": {
-    "coinMult": 1,
+    "coinMult": 6,
     "xpMult": 1,
-    "adReward": 100
+    "adReward": 10000
   },
   "diffDefault": 0,
-  "event": {
-    "id": "evmxvwrt51",
-    "title": "Weekend Boost",
-    "text": "Double coins!",
-    "coinMult": 2,
-    "start": "2026-01-01",
-    "end": "2030-12-31"
-  },
-  "announcement": "New levels coming soon!",
-  "sponsors": [
-    {
-      "id": "sp1",
-      "placement": "menu",
-      "label": "SPONSORED",
-      "title": "Your Brand Here",
-      "text": "Reach thousands of players.",
-      "url": "https://example.com",
-      "cta": "Visit",
-      "start": "2026-01-01",
-      "end": "2030-12-31"
-    },
-    {
-      "id": "sp2",
-      "placement": "store",
-      "label": "SPONSORED",
-      "title": "Store Partner",
-      "text": "Special offer for Finger Balance players.",
-      "url": "https://example.com/offer",
-      "cta": "Open"
-    },
-    {
-      "id": "sp3",
-      "placement": "result",
-      "label": "SPONSORED",
-      "title": "Challenge Sponsor",
-      "text": "Sponsored daily challenge.",
-      "url": "https://example.com/c"
-    }
-  ],
+  "event": null,
+  "announcement": "شوخی نکردم",
+  "sponsors": [],
   "codes": {
-    "sha256:bc3b7fdb033ce59b2642b394e466dfe8784d1f9d98c3ea6cf1b0ee9c4ed13b4e": {}
+    "sha256:74b313a5c9bcb2a8b02b5695881c3990362690cef6b8e8f3fbd7c957a40922b3": {
+      "coins": 10000,
+      "item": "crystal",
+      "expires": "2026-12-26"
+    }
   },
   "analyticsUrl": "",
   "admob": {
