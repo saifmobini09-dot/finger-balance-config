@@ -8,9 +8,9 @@
     "codes": false
   },
   "rewards": {
-    "coinMult": 6,
+    "coinMult": 1,
     "xpMult": 1,
-    "adReward": 10000
+    "adReward": 100
   },
   "diffDefault": 0,
   "event": null,
